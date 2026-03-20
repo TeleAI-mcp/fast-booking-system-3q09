@@ -1,2 +1,3 @@
-# fast-booking-system-3q09
-Automated issue comment bot repository
+# Fast Booking System 3Q09
+
+Automated issue comment bot repository.
